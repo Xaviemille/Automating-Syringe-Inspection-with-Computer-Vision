@@ -366,3 +366,6 @@ def main():
         notes=args.notes,
         direction=args.direction,
     )
+    
+if __name__ == "__main__":
+    main()
