@@ -1,0 +1,6 @@
+# Capture rig (Windows lab PC with an NI DAQ card and a Basler camera)
+numpy
+matplotlib
+opencv-python
+pypylon
+PyDAQmx

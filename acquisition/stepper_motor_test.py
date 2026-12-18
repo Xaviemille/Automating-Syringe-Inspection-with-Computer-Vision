@@ -48,7 +48,7 @@ def stopCallback(event):
     start_buggy = 'False'
 def closeCallback(event):
     d.clear()
-    d.__end_()
+    d.__end__()
     plt.close('all') #close all open figure windows
 
 # Create digital output object

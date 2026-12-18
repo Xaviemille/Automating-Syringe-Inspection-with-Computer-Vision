@@ -1,0 +1,8 @@
+# Analysis notebooks (run on Google Colab with a T4 GPU, Python 3.13)
+torch
+torchvision
+scikit-learn
+numpy
+pandas
+matplotlib
+Pillow
